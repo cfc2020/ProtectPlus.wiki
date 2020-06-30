@@ -1,1 +1,1 @@
-Welcome to the ProtectPlus wiki!
+The purpose of ProtectPlus is to help healthcare workers in a health crisis such as COVID19. This app allows the community to donate critical resources such as meals, safe place for health care workers to sleep and relax and so on. To protect the community, we must protect the healthcare workers first.
